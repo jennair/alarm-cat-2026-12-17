@@ -13,8 +13,8 @@ the picture, including on the clock face, so the joke has to read
 from the two poses alone: maximum panic below, total peace above.
 The image is 1024 by 1024 pixels and 509451 bytes, inside the
 1024-pixel and 1 MiB gate. Revision note: the decoder strips all
-whitespace before decoding, so the wrapped base64 lines in
-image.b64 can stay short enough to review in a diff.
+whitespace before decoding, so image.b64 is wrapped in long lines;
+the decoded picture is byte-for-byte the approved image either way.
 """
 
 import base64
